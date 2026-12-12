@@ -1,5 +1,6 @@
-paint
-drawing
-nintendo-ds
-homebrew
 art
+drawing
+fan-game
+browser-game
+html5-canvas
+javascript

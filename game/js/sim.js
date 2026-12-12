@@ -1,5 +1,4 @@
 'use strict';
-// DS Paint tribute — pure pixel-buffer sim (no DOM) for headless tests.
 const SIM = (() => {
   const D = DATA;
   const W = D.SCREEN.w, H = D.SCREEN.h;

@@ -1,5 +1,4 @@
 'use strict';
-// DS Paint tribute — shell: stylus input on bottom screen, toolbar clicks.
 (function () {
   const cv = document.getElementById('paint');
   const top = document.getElementById('top');

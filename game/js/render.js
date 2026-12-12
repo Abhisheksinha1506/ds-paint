@@ -1,5 +1,4 @@
 'use strict';
-// DS Paint tribute — dual-screen DS-styled renderer.
 const RENDER = (() => {
   const D = DATA;
   let ctx, top;
@@ -44,7 +43,7 @@ const RENDER = (() => {
     top.putImageData(img, 0, 0);
     top.restore();
     top.fillStyle = '#ffd54f'; top.font = 'bold 14px monospace'; top.textAlign = 'left';
-    top.fillText('DS PAINT  v0.8.0329', 10, 24);
+    top.fillText('TWIN SCREEN DOODLE  v0.8.0329', 10, 24);
     top.fillStyle = '#90a4ae'; top.font = '11px monospace';
     top.fillText(`tool:${s.tool}  color:${D.COLORS[s.color]}  brush:${s.brush}  strokes:${s.strokes}  undo:${s.undo.length}`, 10, 44);
     top.fillText('DRAW SOMETHING BRILLIANT', 10, 170);

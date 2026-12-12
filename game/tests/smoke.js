@@ -5,7 +5,7 @@ const SIM = require('../js/sim.js');
 let pass=0,fail=0;
 const ok=(c,m)=>{if(c)pass++;else{fail++;console.log('FAIL:',m)}};
 const s=SIM.create();
-ok(s.w===256&&s.h===192,'DS-native 256x192 buffer');
+ok(s.w===256&&s.h===192,'native 256x192 buffer');
 ok(s.buf.length===256*192*4,'RGBA buffer size');
 ok(s.buf[0]===255&&s.buf[1]===255&&s.buf[2]===255,'canvas starts white');
 s.tool='pen';s.color=8;s.brush=2;
