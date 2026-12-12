@@ -35,6 +35,8 @@ const SIM = (() => {
     }
   }
   function line(s, x0, y0, x1, y1) {
+    // pointer positions are fractional; the loop below only ends on whole pixels
+    x0 = Math.floor(x0); y0 = Math.floor(y0); x1 = Math.floor(x1); y1 = Math.floor(y1);
     // Bresenham with stamps for smooth strokes
     const dx = Math.abs(x1 - x0), dy = -Math.abs(y1 - y0);
     const sx = x0 < x1 ? 1 : -1, sy = y0 < y1 ? 1 : -1;

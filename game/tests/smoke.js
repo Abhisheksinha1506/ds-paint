@@ -30,5 +30,8 @@ const cs=SIM.toDataURL(s);
 ok(typeof cs==='string'&&cs.startsWith('paint-checksum:'),'headless export checksum');
 ok(s.strokes>=3,'stroke counting');
 ok(D.BRUSHES.length===4&&D.COLORS.length===15,'palette+brushes defined');
+const f=SIM.create();
+SIM.down(f,10.3,20.7);SIM.move(f,88.9,61.2);SIM.up(f);
+ok(f.strokes===1&&f.last===null,'stroke with fractional pointer positions finishes');
 console.log(`\n${pass} pass, ${fail} fail`);
 process.exit(fail?1:0);

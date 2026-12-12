@@ -1,5 +1,6 @@
 'use strict';
 (function () {
+  const D = DATA;
   const cv = document.getElementById('paint');
   const top = document.getElementById('top');
   RENDER.init(cv, top);
