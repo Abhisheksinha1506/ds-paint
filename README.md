@@ -1,5 +1,7 @@
 # DS Paint — Tribute
 
+![Concept art: A dual-screen handheld on a messy desk, its stylus sweeping a rainbow landscape across the touch screen.](docs/concept-art.svg)
+
 ## Overview
 
 DS Paint is a Nintendo DS homebrew application distributed as a single
