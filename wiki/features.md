@@ -1,4 +1,4 @@
-# Features (tribute)
+# Features
 
 - 256×192 canvas — the DS touch screen's native resolution
 - Pen, flood fill, eraser tools

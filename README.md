@@ -4,7 +4,7 @@
 
 Draw on one screen and see it on another: brushes, 15 colours, fill and undo.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://twin-screen-doodle.vercel.app
 

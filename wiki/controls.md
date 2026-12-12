@@ -1,4 +1,4 @@
-# Controls (tribute)
+# Controls
 
 - **Drag on canvas** — draw
 - **Click palette** — pick color (auto-switches to pen)
